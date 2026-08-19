@@ -1,0 +1,28 @@
+{
+  "assemblies": [
+    {
+      "name": "AmaPa_v01",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "AmaPa_v01-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "AmaPa_v01.fasta",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "AmaPa_v01.fasta.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    }
+  ],
+  "configuration": {},
+  "connections": [],
+  "defaultSession": {
+    "name": "New Session"
+  },
+  "tracks": []
+}
